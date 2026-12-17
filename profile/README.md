@@ -1,0 +1,31 @@
+# Softel vdm, Inc.
+
+Windows UI controls since 1994: a tree grid, tabs, a combo box, masked edit, date fields, a scheduler and dark mode, for Windows Forms on .NET 10 and the .NET Framework, for C/C++ and MFC, and as ActiveX controls.
+
+## Windows Forms samples
+
+Each repository holds the C# and VB.NET sample projects of one product, free to copy into your own applications under the MIT License. The products themselves are commercial, with a free trial on each product page.
+
+| Product | What it is | Samples |
+| --- | --- | --- |
+| [SftTree/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20NET%203%200?ProductId=3119) | A tree grid: a tree control with multiple columns (TreeListView) | [SftTree-NET-Samples](https://github.com/softelvdm/SftTree-NET-Samples) |
+| [SftTabs/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20NET%203%200?ProductId=3133) | A tab control with tabs on any side, multiple rows, close buttons and eight looks | [SftTabs-NET-Samples](https://github.com/softelvdm/SftTabs-NET-Samples) |
+| [SftBox/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20NET%203%200?ProductId=3138) | A combo box with a multi-column, hierarchical dropdown list | [SftBox-NET-Samples](https://github.com/softelvdm/SftBox-NET-Samples) |
+| [SftMask/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20NET%203%200?ProductId=3139) | A masked edit control with numeric fields, a popup calculator and autocomplete | [SftMask-NET-Samples](https://github.com/softelvdm/SftMask-NET-Samples) |
+| [SftDate/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20NET%203%200?ProductId=3137) | Date, time and range fields and a month calendar | [SftDate-NET-Samples](https://github.com/softelvdm/SftDate-NET-Samples) |
+| [SftSchedule/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftSchedule%20NET%203%200?ProductId=3143) | A scheduler and calendar control with day, week, month, timeline and agenda views | [SftSchedule-NET-Samples](https://github.com/softelvdm/SftSchedule-NET-Samples) |
+| [SftStyle/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftStyle%20NET%203%200?ProductId=3142) | Dark mode for Windows Forms applications, with a message box, task dialog, color dialog and slider | [SftStyle-NET-Samples](https://github.com/softelvdm/SftStyle-NET-Samples) |
+
+## C/C++ and ActiveX
+
+For C, C++ and MFC applications: [SftTree/DLL 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20DLL%208%200?ProductId=3125), [SftTabs/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20DLL%207%200?ProductId=3126), [SftBox/DLL 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20DLL%206%200?ProductId=3127), [SftMask/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20DLL%207%200?ProductId=3128), [SftButton/DLL 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20DLL%203%200?ProductId=3130) and [SftDate/DLL 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20DLL%202%200?ProductId=3140).
+
+As ActiveX controls: [SftTree/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20OCX%208%200?ProductId=3131), [SftTabs/OCX 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20OCX%207%200?ProductId=3135), [SftBox/OCX 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20OCX%206%200?ProductId=3136), [SftMask/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20OCX%208%200?ProductId=3134), [SftButton/OCX 4.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20OCX%204%200?ProductId=3118) and [SftDate/OCX 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20OCX%202%200?ProductId=3141).
+
+## Documentation
+
+The documentation of every product is online at [softelvdm.com/Documentation](https://softelvdm.com/Documentation). GitHub Copilot, Claude Code and other assistants that support remote MCP servers can search and read it through `https://softelvdm.com/mcp` after you sign in once with a softelvdm.com account, and it is also published as [llms.txt](https://softelvdm.com/llms.txt).
+
+## Contact
+
+[softelvdm.com](https://softelvdm.com) · support@softelvdm.com
