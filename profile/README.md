@@ -29,9 +29,19 @@ C and C++/MFC sample projects for the Win32 controls.
 | [SftButton/DLL 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20DLL%203%200?ProductId=3130) | A button control with images, gradients and a dropdown arrow | [SftButton-DLL-Samples](https://github.com/softelvdm/SftButton-DLL-Samples) |
 | [SftDate/DLL 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20DLL%202%200?ProductId=3140) | Date, time and range fields and a month calendar | [SftDate-DLL-Samples](https://github.com/softelvdm/SftDate-DLL-Samples) |
 
-## ActiveX
+## ActiveX samples
 
-As ActiveX controls: [SftTree/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20OCX%208%200?ProductId=3131), [SftTabs/OCX 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20OCX%207%200?ProductId=3135), [SftBox/OCX 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20OCX%206%200?ProductId=3136), [SftMask/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20OCX%208%200?ProductId=3134), [SftButton/OCX 4.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20OCX%204%200?ProductId=3118) and [SftDate/OCX 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20OCX%202%200?ProductId=3141).
+C#, VB.NET and C++/MFC sample projects for the ActiveX controls.
+
+| Product | What it is | Samples |
+| --- | --- | --- |
+| [SftTree/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20OCX%208%200?ProductId=3131) | A tree grid: a tree control with multiple columns | [SftTree-OCX-Samples](https://github.com/softelvdm/SftTree-OCX-Samples) |
+| [SftBox/OCX 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20OCX%206%200?ProductId=3136) | A combo box with a multi-column, hierarchical dropdown list | [SftBox-OCX-Samples](https://github.com/softelvdm/SftBox-OCX-Samples) |
+| [SftMask/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20OCX%208%200?ProductId=3134) | A masked edit control with a popup calendar, calculator and autocomplete | [SftMask-OCX-Samples](https://github.com/softelvdm/SftMask-OCX-Samples) |
+| [SftButton/OCX 4.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20OCX%204%200?ProductId=3118) | A button control with images, animations, dropdown and toggle buttons | [SftButton-OCX-Samples](https://github.com/softelvdm/SftButton-OCX-Samples) |
+| [SftDate/OCX 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20OCX%202%200?ProductId=3141) | Date, time and range fields and a month calendar | [SftDate-OCX-Samples](https://github.com/softelvdm/SftDate-OCX-Samples) |
+
+[SftTabs/OCX 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20OCX%207%200?ProductId=3135), the ActiveX tab control, is also available.
 
 ## Documentation
 
