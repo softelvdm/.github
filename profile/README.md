@@ -16,9 +16,20 @@ Each repository holds the C# and VB.NET sample projects of one product, free to 
 | [SftSchedule/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftSchedule%20NET%203%200?ProductId=3143) | A scheduler and calendar control with day, week, month, timeline and agenda views | [SftSchedule-NET-Samples](https://github.com/softelvdm/SftSchedule-NET-Samples) |
 | [SftStyle/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftStyle%20NET%203%200?ProductId=3142) | Dark mode for Windows Forms applications, with a message box, task dialog, color dialog and slider | [SftStyle-NET-Samples](https://github.com/softelvdm/SftStyle-NET-Samples) |
 
-## C/C++ and ActiveX
+## C/C++ samples
 
-For C, C++ and MFC applications: [SftTree/DLL 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20DLL%208%200?ProductId=3125), [SftTabs/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20DLL%207%200?ProductId=3126), [SftBox/DLL 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20DLL%206%200?ProductId=3127), [SftMask/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20DLL%207%200?ProductId=3128), [SftButton/DLL 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20DLL%203%200?ProductId=3130) and [SftDate/DLL 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20DLL%202%200?ProductId=3140).
+C and C++/MFC sample projects for the Win32 controls.
+
+| Product | What it is | Samples |
+| --- | --- | --- |
+| [SftTree/DLL 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20DLL%208%200?ProductId=3125) | A tree grid: a tree control with multiple columns | [SftTree-DLL-Samples](https://github.com/softelvdm/SftTree-DLL-Samples) |
+| [SftTabs/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20DLL%207%200?ProductId=3126) | A tab control with multiple rows of tabs, 75 tab styles and tabbed dialogs | [SftTabs-DLL-Samples](https://github.com/softelvdm/SftTabs-DLL-Samples) |
+| [SftBox/DLL 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20DLL%206%200?ProductId=3127) | A combo box with a multi-column, hierarchical dropdown list | [SftBox-DLL-Samples](https://github.com/softelvdm/SftBox-DLL-Samples) |
+| [SftMask/DLL 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20DLL%207%200?ProductId=3128) | A masked edit control with a dropdown calendar, calculator and autocomplete | [SftMask-DLL-Samples](https://github.com/softelvdm/SftMask-DLL-Samples) |
+| [SftButton/DLL 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20DLL%203%200?ProductId=3130) | A button control with images, gradients and a dropdown arrow | [SftButton-DLL-Samples](https://github.com/softelvdm/SftButton-DLL-Samples) |
+| [SftDate/DLL 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20DLL%202%200?ProductId=3140) | Date, time and range fields and a month calendar | [SftDate-DLL-Samples](https://github.com/softelvdm/SftDate-DLL-Samples) |
+
+## ActiveX
 
 As ActiveX controls: [SftTree/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftTree%20OCX%208%200?ProductId=3131), [SftTabs/OCX 7.0](https://softelvdm.com/Store/Product-Detail/Name/SftTabs%20OCX%207%200?ProductId=3135), [SftBox/OCX 6.0](https://softelvdm.com/Store/Product-Detail/Name/SftBox%20OCX%206%200?ProductId=3136), [SftMask/OCX 8.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20OCX%208%200?ProductId=3134), [SftButton/OCX 4.0](https://softelvdm.com/Store/Product-Detail/Name/SftButton%20OCX%204%200?ProductId=3118) and [SftDate/OCX 2.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20OCX%202%200?ProductId=3141).
 
