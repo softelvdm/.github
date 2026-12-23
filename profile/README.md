@@ -1,6 +1,6 @@
 # Softel vdm, Inc.
 
-Windows UI controls since 1994: a tree grid, tabs, a combo box, masked edit, date fields, a scheduler, folder and file controls and dark mode, for Windows Forms on .NET 10 and the .NET Framework, for C/C++ and MFC, and as ActiveX controls.
+Windows UI controls since 1994: a tree grid, tabs, a combo box, masked edit, date fields, a scheduler, charts, folder and file controls and dark mode, for Windows Forms on .NET 10 and the .NET Framework, for C/C++ and MFC, and as ActiveX controls.
 
 ## Windows Forms samples
 
@@ -14,6 +14,7 @@ Each repository holds the C# and VB.NET sample projects of one product, free to 
 | [SftMask/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftMask%20NET%203%200?ProductId=3139) | A masked edit control with numeric fields, a popup calculator and autocomplete | [SftMask-NET-Samples](https://github.com/softelvdm/SftMask-NET-Samples) |
 | [SftDate/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftDate%20NET%203%200?ProductId=3137) | Date, time and range fields and a month calendar | [SftDate-NET-Samples](https://github.com/softelvdm/SftDate-NET-Samples) |
 | [SftSchedule/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftSchedule%20NET%203%200?ProductId=3143) | A scheduler and calendar control with day, week, month, timeline and agenda views | [SftSchedule-NET-Samples](https://github.com/softelvdm/SftSchedule-NET-Samples) |
+| [SftChart/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftChart%20NET%203%200?ProductId=3145) | A chart control with 42 chart types, zooming, live data, annotations, export and printing | [SftChart-NET-Samples](https://github.com/softelvdm/SftChart-NET-Samples) |
 | [SftDirectory/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftDirectory%20NET%203%200?ProductId=3144) | Folder and file controls: a folder tree, a file list, an address bar and folder, open and save dialogs | [SftDirectory-NET-Samples](https://github.com/softelvdm/SftDirectory-NET-Samples) |
 | [SftStyle/NET 3.0](https://softelvdm.com/Store/Product-Detail/Name/SftStyle%20NET%203%200?ProductId=3142) | Dark mode for Windows Forms applications, with a message box, task dialog, color dialog and slider | [SftStyle-NET-Samples](https://github.com/softelvdm/SftStyle-NET-Samples) |
 
