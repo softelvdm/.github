@@ -2,6 +2,10 @@
 
 Windows UI controls since 1994: a tree grid, tabs, a combo box, masked edit, date fields, a scheduler, charts, folder and file controls and dark mode, for Windows Forms on .NET 10 and the .NET Framework, for C/C++ and MFC, and as ActiveX controls.
 
+## A complete application
+
+[**Commit Explorer**](https://github.com/softelvdm/CommitExplorer) is a Git client for .NET 10, written in C# with seven of our Windows Forms controls: the commit graph and side-by-side differences in a tree grid, tabs, charts, filters and dark mode, with all of its source code under the MIT License.
+
 ## Windows Forms samples
 
 Each repository holds the C# and VB.NET sample projects of one product, free to copy into your own applications under the MIT License. The products themselves are commercial, with a free trial on each product page.
